@@ -31,8 +31,8 @@ Given a user's historical order sequence, we frame this as a **per-user, per-pro
 
 | File | Description |
 |---|---|
-| `Team_Project_Group_2_Instacart_final_version_0318.ipynb` | Main notebook — full pipeline (EDA → features → modeling → case study) |
-| `Team_Project_Group_2_Instacart_Report_v5.pdf` | Final written report |
+| `instacart_analysis.ipynb` | Main notebook — full pipeline (EDA → features → modeling → case study) |
+| `instacart_report.pdf` | Final written report |
 
 ---
 
@@ -80,7 +80,7 @@ cd Instacart-Market-Basket-Analysis
 pip install numpy pandas scikit-learn lightgbm xgboost matplotlib seaborn jupyter
 
 # 4. Launch the notebook
-jupyter notebook Team_Project_Group_2_Instacart_final_version_0318.ipynb
+jupyter notebook instacart_analysis.ipynb
 ```
 
 Run the notebook top-to-bottom. Part 1 uses the full dataset; Part 2 uses a 5% user-level sample for tractable training.
