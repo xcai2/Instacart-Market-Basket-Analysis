@@ -12,7 +12,7 @@ Given a user's historical order sequence, we frame this as a **per-user, per-pro
 >
 > This project uses the public **Instacart Online Grocery Basket Analysis Dataset**. You must download it yourself before running the notebook.
 >
-> **Download from Kaggle** → https://www.kaggle.com/c/instacart-market-basket-analysis/data
+> **Download from Kaggle** → https://www.kaggle.com/datasets/psparks/instacart-market-basket-analysis
 >
 > After downloading, place **all** of the following CSV files in the project root:
 >
@@ -33,7 +33,6 @@ Given a user's historical order sequence, we frame this as a **per-user, per-pro
 |---|---|
 | `Team_Project_Group_2_Instacart_final_version_0318.ipynb` | Main notebook — full pipeline (EDA → features → modeling → case study) |
 | `Team_Project_Group_2_Instacart_Report_v5.pdf` | Final written report |
-| `best_model_predictions.csv` | Top-K predictions from the best model on the held-out test set |
 
 ---
 
